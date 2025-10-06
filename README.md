@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/drive/1YTpT52l5QuqT2-VtprjkQi
 3. Run the app:
    `npm run dev`
 # lawyer-frontend
+# maverick-lawyer10
